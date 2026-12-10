@@ -831,3 +831,11 @@ section.field-strip-wrap{padding-top:48px; padding-bottom:40px;}
   .people-head{grid-template-columns:1fr; gap:22px;}
   .people-head-photo{order:-1;}
 }
+
+/* join page: photo credits on cards, two-photo strip after the letter */
+.card .photo-credit{font-size:12px; color:var(--ink-soft); margin:10px 0 0;}
+.join-strip{grid-template-columns:repeat(2, 1fr); margin-top:36px;}
+.join-strip figure{aspect-ratio:3/2;}
+@media (max-width:600px){
+  .card-grid.cols-2{grid-template-columns:1fr;}
+}
