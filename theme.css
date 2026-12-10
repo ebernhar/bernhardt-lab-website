@@ -818,3 +818,16 @@ section.field-strip-wrap{padding-top:48px; padding-bottom:40px;}
   .service-grid{grid-template-columns:1fr;}
   .field-strip{grid-template-columns:repeat(2, 1fr);}
 }
+
+/* people page: reunion photo beside the intro, lab-life mosaic */
+.people-head{display:grid; grid-template-columns:1fr 440px; gap:40px; align-items:center;}
+.people-head-photo{margin:0;}
+.people-head-photo .photo-frame{aspect-ratio:4/3;}
+.people-head-photo figcaption{font-size:13px; color:var(--ink-soft); margin-top:8px;}
+.people-mosaic{grid-auto-flow:dense;}
+.home-tile.tall{grid-row:span 2;}
+
+@media (max-width:880px){
+  .people-head{grid-template-columns:1fr; gap:22px;}
+  .people-head-photo{order:-1;}
+}
