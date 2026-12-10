@@ -670,10 +670,6 @@ footer a:hover{text-decoration:underline;}
   .card-grid{grid-template-columns:1fr;}
 }
 
-/* job ad banner (join page) */
-section.job-ad{padding:32px 24px 0;}
-.job-ad img{width:100%; height:auto; border-radius:10px; border:1px solid var(--line);}
-.job-ad-cap{font-size:15px; color:var(--ink-soft); margin:12px 0 0;}
 
 /* phones and tablets: menu drops to its own row and scrolls sideways */
 @media (max-width: 880px){
@@ -697,7 +693,7 @@ section.job-ad{padding:32px 24px 0;}
   position:relative;
   min-height:clamp(460px, 78vh, 720px);
   display:flex; align-items:flex-end;
-  background:#2a2a22 url('images/home/band-01-peru-river.jpg') center 38%/cover no-repeat;
+  background:#2a2a22 url('images/home-band-01-peru-river.jpg') center 38%/cover no-repeat;
   color:#fff;
 }
 .home-hero::before{
@@ -728,16 +724,6 @@ section.job-ad{padding:32px 24px 0;}
   font-size:11.5px; color:rgba(255,255,255,0.75);
 }
 
-/* hiring strip */
-.home-hiring{background:var(--leaf); color:#fff;}
-.home-hiring-inner{
-  max-width:1120px; margin:0 auto; padding:18px 24px;
-  display:flex; align-items:center; gap:18px; flex-wrap:wrap;
-}
-.home-hiring img{width:64px; height:64px; object-fit:cover; border-radius:50%; border:2px solid rgba(255,255,255,0.6);}
-.home-hiring p{margin:0; flex:1 1 320px; font-size:16px;}
-.home-hiring strong{font-family:var(--serif); font-size:20px; display:block;}
-.home-hiring a.btn{background:#fff; color:var(--leaf); font-weight:600;}
 
 /* section headings: plain, no numbered kickers */
 .home-head{max-width:640px; margin-bottom:30px;}
